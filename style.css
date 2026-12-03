@@ -1,0 +1,19 @@
+body {
+  font-family: 'Inter', 'Hind Siliguri', sans-serif;
+  overflow-x: hidden;
+}
+
+.faq-content {
+  transition: max-height 0.3s ease-out, padding 0.3s ease;
+  overflow: hidden;
+  max-height: 0;
+}
+
+.faq-item.active .faq-content {
+  max-height: 400px;
+  padding-bottom: 1.25rem;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
